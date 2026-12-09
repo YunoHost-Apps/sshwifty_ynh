@@ -7,7 +7,7 @@ name = "Sshwifty"
 description.en = "Web SSH & Telnet (WebSSH & WebTelnet client)"
 description.fr = "Web SSH et Telnet (client Web SSH et Web Telnet)"
 
-version = "0.4.13~ynh1"
+version = "0.4.15~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -46,12 +46,12 @@ ram.runtime = "50M"
 
     [resources.sources.main]
     in_subdir = false
-    amd64.url = "https://github.com/nirui/sshwifty/releases/download/0.4.13-beta-release-prebuild/sshwifty_0.4.13-beta-release_linux_amd64.tar.gz"
-    amd64.sha256 = "3876aa25594241e08627a818d914ee10f9a38407bef638cf8d470aa3b369429d"
-    arm64.url = "https://github.com/nirui/sshwifty/releases/download/0.4.13-beta-release-prebuild/sshwifty_0.4.13-beta-release_linux_arm64.tar.gz"
-    arm64.sha256 = "a535c9123e463e51cfa0d2c293d686cf6f2c9f0c82ba849dd8772a505c4d5e90"
-    armhf.url = "https://github.com/nirui/sshwifty/releases/download/0.4.13-beta-release-prebuild/sshwifty_0.4.13-beta-release_linux_arm.tar.gz"
-    armhf.sha256 = "bf5b610564a69b0e87a6aaa7662b50ded16e46fa11c100308d42e4645cb9902a"
+    amd64.url = "https://github.com/nirui/sshwifty/releases/download/0.4.15-beta-release-prebuild/sshwifty_0.4.15-beta-release_linux_amd64.tar.gz"
+    amd64.sha256 = "efe2163c6d8d83b2b9096afdf59646d28a3c11a1b54529ea10d54ca50425c5b8"
+    arm64.url = "https://github.com/nirui/sshwifty/releases/download/0.4.15-beta-release-prebuild/sshwifty_0.4.15-beta-release_linux_arm64.tar.gz"
+    arm64.sha256 = "5fea16737ef8d7bec8754dcdf67e9fe72bb7c931c79ed9469c50e4ef9d453a5f"
+    armhf.url = "https://github.com/nirui/sshwifty/releases/download/0.4.15-beta-release-prebuild/sshwifty_0.4.15-beta-release_linux_arm.tar.gz"
+    armhf.sha256 = "d7cb7c9e835ac3edd9a40cfc95511751f76fba45b7844d4c66c6c95220bce34e"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.version_regex = "^(.*)-beta-release-prebuild$"
